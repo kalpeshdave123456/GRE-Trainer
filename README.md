@@ -1,27 +1,27 @@
 # GRE Trainer
 
-Professional GRE coaching site for STEM students, ready to host on GitHub Pages.
+GitHub-ready GRE preparation website for STEM-focused students.
 
-## What is included
+## Included
+- polished student-facing homepage
+- 8-week and 12-week plans
+- vocabulary review page plus timed verbal drills
+- quant formula page plus timed topic drills
+- 25 interactive GRE-style full mocks
+- score targets, analytics, and strategy pages
+- static HTML/CSS/JS, compatible with GitHub Pages
 
-- Beautiful student-facing homepage
-- 8-week and 12-week study plans in clean tables
-- 1200-word verbal list
-- Quant arithmetic formula sheet with numbered tables
-- STEM score targets for CS/AI and EE
-- Analytics page for error logging
-- 10 original GRE-style mock tests
+## Interactive features
+- clickable answer choices
+- section timers
+- progress navigation
+- score card after submission
+- explanation review for wrong answers
+- browser-based topic quizzes and full mocks
 
-## Deploy on GitHub Pages
+## Publish
+1. Upload the folder contents to a GitHub repository.
+2. Enable GitHub Pages from the repository settings.
+3. Use the root folder as the publishing source.
 
-1. Create a new GitHub repository.
-2. Upload all files from this zip to the repository root.
-3. Go to **Settings → Pages**.
-4. Set **Build and deployment** to **Deploy from a branch**.
-5. Select the **main** branch and **/root** folder.
-6. Save. Your site will publish automatically.
-
-## Notes
-
-- The mock questions in this site are original GRE-style practice questions and not official ETS content.
-- The score target page is directional planning guidance for STEM applicants, not an admissions guarantee.
+Feedback: kalpeshdave@gmail.com

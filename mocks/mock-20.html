@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mock 20 · GRE Trainer</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-page="mock-player">
+<header class="site-header" data-site-header data-prefix="../" data-home="../index.html"></header>
+
+<main class="page-hero">
+  <div class="container">
+    <div class="kicker" style="color:#2551a6;background:#eaf2ff;border-color:#bfdbfe">Interactive test mode</div>
+    <h1>Mock Test 20</h1>
+    <p>Use a quiet browser tab and treat this like a real GRE-style session. Section timers run independently, and time expiration will automatically move you forward.</p>
+  </div>
+</main>
+<section class="section">
+  <div class="container">
+    <div id="quizApp" data-mock="20">
+      <div class="card" id="introCard">
+        <h2>Before you begin</h2>
+        <div class="grid-3">
+          <div class="statbox"><strong>Format</strong><div class="small">Verbal 12 + Quant 12 + Verbal 15 + Quant 15 + AWA</div></div>
+          <div class="statbox"><strong>Interface</strong><div class="small">Clickable choices, progress tracker, section timers</div></div>
+          <div class="statbox"><strong>After submit</strong><div class="small">Estimated GRE-style score card and explanations for wrong answers</div></div>
+        </div>
+        <div class="warn">Your essay response is not auto-graded. Use the AWA section as timed writing practice.</div>
+        <div class="button-row"><button class="btn" id="startBtn">Start test</button></div>
+      </div>
+      <div id="testShell" class="quiz-shell hidden">
+        <aside class="quiz-sidebar">
+          <div class="small">Current section</div>
+          <h3 id="sectionTitle" style="margin:6px 0 4px">Section</h3>
+          <div id="sectionMeta" class="small"></div>
+          <div class="quiz-status">
+            <div class="statbox"><div class="small">Timer</div><div class="timer" id="timer">0:00</div></div>
+            <div class="statbox"><div class="small">Answered</div><div class="timer" id="answeredCount" style="font-size:1.4rem">0 / 0</div></div>
+          </div>
+          <div class="progress"><span></span></div>
+          <div class="small" id="autoMsg" style="margin-top:10px;color:#b45309"></div>
+          <hr class="soft">
+          <div class="small"><strong>Sections</strong></div>
+          <div id="sectionLinks" class="section-nav"></div>
+          <hr class="soft">
+          <div class="small"><strong>Questions</strong></div>
+          <div id="questionNav" class="qnav"></div>
+        </aside>
+        <div class="quiz-main">
+          <div id="questionHolder"></div>
+          <div class="question-tools">
+            <button class="btn-secondary" id="prevBtn">Previous</button>
+            <button class="btn" id="nextBtn">Next Question</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="reviewApp" class="hidden"></div>
+  </div>
+</section>
+
+<footer class="footer" data-site-footer></footer>
+<script src="../assets/app.js"></script>
+</body></html>
